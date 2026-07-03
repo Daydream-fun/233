@@ -1,0 +1,22 @@
+{
+  "title": "指令中心",
+  "subtitle": "全局参数注入中枢",
+  "window_info": "窗口 {{current}}/{{total}} | 索提诺: {{sortino}}",
+  "rl.title": "RL 进化参数",
+  "rl.hmm_smoothing_coefficient": "hmm平滑系数",
+  "rl.hmm_smoothing_coefficient_hint": "默认: 1.0",
+  "rl.kama_efficiency_sensitivity": "kama效率灵敏度",
+  "rl.iv_delta_slope": "iv_delta斜率",
+  "rl.iv_delta_slope_hint": "要求: < 0",
+  "rl.soft_update_tau": "软更新tau",
+  "rl.soft_update_tau_hint": "默认: 0.005",
+  "rl.prior_strength_alpha": "先验强度alpha",
+  "rl.prior_strength_alpha_hint": "默认: 1.0",
+  "risk.title": "风控护城河与执行",
+  "risk.max_margin_ratio": "最大保证金比率",
+  "risk.max_margin_ratio_hint": "上限: .15",
+  "risk.max_delta_abs": "最大德尔塔绝对值",
+  "risk.max_delta_abs_hint": "上限: .30",
+  "agents.title": "活跃代理 / 子体制",
+  "agents.no_agents": "无已加载代理"
+}

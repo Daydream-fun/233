@@ -1,0 +1,22 @@
+{
+  "title": "Command Center",
+  "subtitle": "Global Parameter Injection Hub",
+  "window_info": "WINDOW {{current}}/{{total}} | SORTINO: {{sortino}}",
+  "rl.title": "RL Evolution Parameters",
+  "rl.hmm_smoothing_coefficient": "hmm_smoothing_coefficient",
+  "rl.hmm_smoothing_coefficient_hint": "DEF: 1.0",
+  "rl.kama_efficiency_sensitivity": "kama_efficiency_sensitivity",
+  "rl.iv_delta_slope": "iv_delta_slope",
+  "rl.iv_delta_slope_hint": "REQ: < 0",
+  "rl.soft_update_tau": "soft_update_tau",
+  "rl.soft_update_tau_hint": "DEF: 0.005",
+  "rl.prior_strength_alpha": "prior_strength_alpha",
+  "rl.prior_strength_alpha_hint": "DEF: 1.0",
+  "risk.title": "Risk Moat & Execution",
+  "risk.max_margin_ratio": "max_margin_ratio",
+  "risk.max_margin_ratio_hint": "MAX: .15",
+  "risk.max_delta_abs": "max_delta_abs",
+  "risk.max_delta_abs_hint": "MAX: .30",
+  "agents.title": "Active Agents / Sub-Regimes",
+  "agents.no_agents": "No agents loaded"
+}

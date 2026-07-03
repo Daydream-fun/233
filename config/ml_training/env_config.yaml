@@ -1,0 +1,12 @@
+env:
+  window_size: 126
+  taker_fee_multiplier: 2.0
+  slippage_ticks: [2, 3]
+  extreme_iv_percentile: 90.0
+  death_penalty_threshold: 0.08
+  death_penalty_reward: -100.0
+  max_margin_ratio: 0.15
+  sortino_target_return: 0.0
+  walk_forward_train_months: 6
+  walk_forward_val_months: 1
+  initial_capital: 100000.0

@@ -1,0 +1,10 @@
+hmm:
+  n_components: 4
+  covariance_type: "full"
+  n_restarts: 20
+  max_iter: 500
+  tol: 1.0e-6
+  random_seed_base: 42
+  seed_step: 7
+  min_data_points: 365
+  max_training_minutes: 10

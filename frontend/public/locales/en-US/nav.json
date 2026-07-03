@@ -1,0 +1,15 @@
+{
+  "dashboard": "HUD Dashboard",
+  "command_center": "Command Center",
+  "pricing": "Pricing",
+  "alert_center": "Alert Center",
+  "audit_log": "Audit Log",
+  "activity_log": "Activity Log",
+  "system_settings": "System Settings",
+  "brand_name": "AVV 3.0",
+  "brand_version": "V3.0.42_STABLE",
+  "service.data_ingestion": "Data Ingestion",
+  "service.hmm_engine": "HMM Engine",
+  "service.rl_optimizer": "RL Optimizer",
+  "service.redis_bus": "Redis Bus"
+}

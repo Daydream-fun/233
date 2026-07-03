@@ -1,0 +1,15 @@
+{
+  "system_log": "System Log",
+  "execution_feed": "Execution Feed",
+  "export": "EXPORT",
+  "clear": "CLEAR",
+  "column.timestamp": "TIMESTAMP",
+  "column.source": "SOURCE",
+  "column.level": "LEVEL",
+  "column.payload": "PAYLOAD",
+  "column.sym": "SYM",
+  "column.side": "SIDE",
+  "column.size": "SIZE",
+  "column.price": "PRICE",
+  "column.obi": "OBI"
+}

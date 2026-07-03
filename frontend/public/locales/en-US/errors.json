@@ -1,0 +1,22 @@
+{
+  "unknown": "Unknown error",
+  "okx.51001": "Insufficient account balance",
+  "okx.51002": "Account frozen",
+  "okx.51003": "Account does not exist",
+  "okx.51401": "APIKey does not exist",
+  "okx.51410": "Invalid request header",
+  "http.401": "Unauthorized access",
+  "http.403": "Forbidden",
+  "http.429": "Too many requests",
+  "http.500": "Internal server error",
+  "http.502": "Bad gateway",
+  "http.503": "Service unavailable",
+  "business.MARGIN_EXCEEDED": "Insufficient margin",
+  "business.MMP_FROZEN": "MMP frozen",
+  "business.INVALID_CREDENTIALS": "Invalid credentials",
+  "business.TOKEN_EXPIRED": "Session expired",
+  "business.RATE_LIMITED": "Rate limited",
+  "business.WEAK_PASSWORD": "Weak password",
+  "business.PASSWORD_MISMATCH": "Password mismatch",
+  "business.KEY_VERIFICATION_FAILED": "Key verification failed"
+}

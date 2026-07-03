@@ -1,0 +1,11 @@
+{
+  "title": "审计日志",
+  "export": "导出",
+  "loading": "加载中...",
+  "no_logs": "暂无审计日志",
+  "load_failed": "加载失败",
+  "column.timestamp": "时间戳",
+  "column.module": "模块",
+  "column.level": "级别",
+  "column.message": "消息"
+}

@@ -1,0 +1,15 @@
+{
+  "dashboard": "HUD 仪表盘",
+  "command_center": "指令中心",
+  "pricing": "策略定价",
+  "alert_center": "告警中心",
+  "audit_log": "审计日志",
+  "activity_log": "活动日志",
+  "system_settings": "系统配置",
+  "brand_name": "AVV 3.0",
+  "brand_version": "V3.0.42_稳定版",
+  "service.data_ingestion": "数据接入",
+  "service.hmm_engine": "HMM 引擎",
+  "service.rl_optimizer": "RL 优化器",
+  "service.redis_bus": "Redis 总线"
+}

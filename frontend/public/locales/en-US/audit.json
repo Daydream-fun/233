@@ -1,0 +1,11 @@
+{
+  "title": "AUDIT LOG",
+  "export": "EXPORT",
+  "loading": "LOADING...",
+  "no_logs": "NO AUDIT LOGS",
+  "load_failed": "Load failed",
+  "column.timestamp": "TIMESTAMP",
+  "column.module": "MODULE",
+  "column.level": "LEVEL",
+  "column.message": "MESSAGE"
+}

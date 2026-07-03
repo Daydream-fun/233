@@ -1,0 +1,131 @@
+system:
+  name: "AVV 2.0"
+  log_level: "INFO"
+  data_dir: "./data"
+  log_dir: "./data/logs"
+
+exchange:
+  name: "okx"
+  sandbox_mode: false
+  rate_limit_per_2s: 20
+  timeout_ms: 10000
+
+okx:
+  option_underlying: "BTC-USD"
+  option_instrument_prefix: "BTC-USD-"
+  tick_size: 0.5
+
+data_ingestion:
+  spot_symbol: "BTC/USDT"
+  fetch_interval_seconds: 60
+  max_fetch_time_seconds: 5
+  retry_delays: [1, 2, 4]
+  degraded_expiry_hours: 24
+  coinglass_api_base: "https://open-api.coinglass.com"
+  macro_api_base: "https://fred.stlouisfed.org"
+
+hmm:
+  n_components: 4
+  inference_interval_hours: 4
+  max_iterations: 500
+  convergence_tolerance: 1.0e-6
+  min_training_data_days: 365
+  model_path: "./data/models/hmm_model.pkl"
+  kama_period: 10
+  kama_fast_period: 2
+  kama_slow_period: 30
+
+nlp:
+  parse_timeout_seconds: 60
+  sentiment_range: [-1.0, 1.0]
+  hawk_dove_range: [-1.0, 1.0]
+  redis_key_sentiment: "nlp:sentiment_score"
+  redis_key_hawk_dove: "nlp:hawk_dove_index"
+  redis_key_parse_queue: "nlp:parse:queue"
+  redis_ttl_hours: 24
+
+bayesian_prior:
+  strength_alpha: 0.2
+  alpha_min: 0.0
+  alpha_max: 0.5
+
+strategy:
+  confidence_threshold: 0.75
+  ivr_extreme_threshold: 80.0
+  extreme_delta_min: 0.05
+  extreme_delta_max: 0.10
+  skew_threshold: 0.05
+  max_spread_width_multiplier: 3.0
+  sandbox_timeout_seconds: 10
+  min_profit_ratio: 1.5
+  max_loss_pct: 0.08
+  max_net_delta_abs: 0.30
+
+execution:
+  pegged_sor:
+    max_wait_seconds: 300
+    step_interval_seconds: 5
+    decay_approach_factor: 0.5
+  obi:
+    sniper_threshold: -0.8
+    exit_sniper_threshold: -0.5
+    maker_only_range: [-0.3, 0.3]
+    stale_data_threshold_seconds: 2
+    force_maker_delay_seconds: 30
+    slippage_protection_pct: 0.02
+  theta_gamma_cut:
+    check_interval_seconds: 30
+    profit_take_threshold: 0.50
+    force_roll_dte: 21
+    roll_retry_interval_minutes: 5
+    roll_max_retries: 12
+
+doom_hedge:
+  allocation_rate_min: 0.05
+  allocation_rate_max: 0.10
+  put_delta_max: 0.02
+  put_min_dte: 180
+  daily_retry_on_failure: true
+  failure_alert_days: 7
+
+rl:
+  algorithm: "PPO"
+  optimization_interval_days: 7
+  soft_update_tau: 0.1
+  max_margin_ratio: 0.15
+  max_delta_abs: 0.30
+  param_file: "./config/rl_params.json"
+  hot_load_check_seconds: 5
+  ppo_learning_rate: 3.0e-4
+  total_timesteps: 10000
+
+redis:
+  host: "localhost"
+  port: 6379
+  db: 0
+  password: null
+
+hummingbot_adapter:
+  okx_ws_url: "wss://ws.okx.com:8443/ws/v5/public"
+  okx_ws_sandbox_url: "wss://wspap.okx.com:8443/ws/v5/public?brokerId=9999"
+  deribit_ws_url: "wss://www.deribit.com/ws/api/v2"
+  deribit_ws_test_url: "wss://test.deribit.com/ws/api/v2"
+  ping_interval_seconds: 15
+  reconnect_max_attempts: 10
+  reconnect_base_delay_seconds: 1.0
+  reconnect_max_delay_seconds: 30.0
+
+label_switching_detector:
+  consistency_threshold: 0.8
+
+purged_kfold:
+  n_splits: 5
+  embargo_days: 5
+  min_train_days: 180
+
+persistence:
+  sqlite_path: "./data/avv2.db"
+  parquet_dir: "./data/historical"
+  audit_log_dir: "./data/logs"
+  data_retention_days: 180
+  audit_retention_days: 90

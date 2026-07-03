@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "hmm_smoothing_coefficient": 0.5,
+  "kama_efficiency_sensitivity": 0.480139,
+  "iv_delta_slope": 0.000362,
+  "soft_update_tau": 0.1,
+  "max_margin_ratio": 0.15,
+  "max_delta_abs": 0.3,
+  "prior_strength_alpha": 0.2,
+  "timestamp": 1782970126.1859944
+}

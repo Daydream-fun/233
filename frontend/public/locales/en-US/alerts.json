@@ -1,0 +1,14 @@
+{
+  "title": "ALERT CENTER",
+  "clear_all": "CLEAR ALL",
+  "level.ALL": "ALL",
+  "level.CRITICAL": "CRITICAL",
+  "level.WARNING": "WARNING",
+  "level.INFO": "INFO",
+  "module.ALL": "ALL",
+  "alert_count": "{{count}} alerts",
+  "no_alerts": "NO ALERTS",
+  "dismiss": "DISMISS",
+  "critical_modal.title": "CRITICAL ALERT",
+  "critical_modal.acknowledge": "ACKNOWLEDGE"
+}

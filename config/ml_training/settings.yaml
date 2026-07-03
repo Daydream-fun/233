@@ -1,0 +1,15 @@
+data:
+  options_dir: "./data/historical/options"
+  macro_cache_dir: "./data/historical/macro"
+  output_dir: "./data/feature_matrices"
+
+api:
+  defillama_base: "https://api.llama.fi"
+  defillama_stablecoins: "/stablecoins"
+  fred_series: "DGS10"
+  yfinance_tickers: ["^GSPC", "^VIX"]
+
+processing:
+  max_memory_gb: 28
+  max_workers: 14
+  file_size_threshold_lazy_gb: 1.0

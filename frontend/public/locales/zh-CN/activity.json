@@ -1,0 +1,15 @@
+{
+  "system_log": "系统日志",
+  "execution_feed": "执行记录",
+  "export": "导出",
+  "clear": "清空",
+  "column.timestamp": "时间戳",
+  "column.source": "来源",
+  "column.level": "级别",
+  "column.payload": "内容",
+  "column.sym": "标的",
+  "column.side": "方向",
+  "column.size": "数量",
+  "column.price": "价格",
+  "column.obi": "OBI"
+}

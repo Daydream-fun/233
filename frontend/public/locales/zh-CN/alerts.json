@@ -1,0 +1,14 @@
+{
+  "title": "告警中心",
+  "clear_all": "清空全部",
+  "level.ALL": "全部",
+  "level.CRITICAL": "严重",
+  "level.WARNING": "警告",
+  "level.INFO": "信息",
+  "module.ALL": "全部",
+  "alert_count": "共 {{count}} 条告警",
+  "no_alerts": "暂无告警",
+  "dismiss": "关闭",
+  "critical_modal.title": "严重告警",
+  "critical_modal.acknowledge": "确认收到"
+}

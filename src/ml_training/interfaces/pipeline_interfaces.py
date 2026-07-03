@@ -1,0 +1,23 @@
+from typing import Protocol, List, Dict, Any, Optional, runtime_checkable
+import polars as pl
+from src.ml_training.models.hmm_models import HMMModelArtifact, HMMModelParams
+from src.ml_training.models.rl_models import TrainingReport
+
+
+@runtime_checkable
+class IFeatureMatrixProvider(Protocol):
+    def get_aligned_feature_matrix(self) -> pl.DataFrame: ...
+    def get_feature_names(self) -> List[str]: ...
+
+
+@runtime_checkable
+class IHMMModelOutput(Protocol):
+    def save_model_artifact(self, artifact: HMMModelArtifact, path: str) -> None: ...
+    def get_model_params(self) -> HMMModelParams: ...
+    def get_label_map(self) -> Dict[int, str]: ...
+
+
+@runtime_checkable
+class IRLPolicyOutput(Protocol):
+    def save_policy_weights(self, path: str) -> None: ...
+    def get_training_report(self) -> TrainingReport: ...
